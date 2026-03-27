@@ -1,0 +1,7 @@
+flask
+gunicorn
+groq
+langgraph
+gspread
+google-auth
+python-telegram-bot
